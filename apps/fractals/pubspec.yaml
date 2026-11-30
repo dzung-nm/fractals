@@ -1,8 +1,8 @@
 name: fractals
 resolution: workspace
-description: "A new Flutter project."
+description: "A Flutter project for generating fractals."
 publish_to: 'none'
-version: 0.1.0+1
+version: 1.0.0
 
 environment:
   sdk: ^3.13.4
